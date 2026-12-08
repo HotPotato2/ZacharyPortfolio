@@ -1,3 +1,4 @@
+
 ---
 layout: project
 title: Final Portfolio Project for Statics & Mechanics of Solids
@@ -5,11 +6,14 @@ description: Bridge design from scratch
 technologies:
   - Statics
   - Mechanics of Solids
-featured: true   # change to true to always show this project on your home page
+featured: true
 image: /assets/images/staticsCover.png
-imagealt: My Beautiful Statics Notes
+imagealt: My Statics and Mechanics of Solids project
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
+<iframe
+  src="/assets/PDFs/StaticsFinalProject.pdf"
+  width="100%"
+  height="900px"
+  style="border: none;">
+</iframe>
