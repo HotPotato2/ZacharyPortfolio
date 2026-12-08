@@ -12,7 +12,7 @@ imagealt: My Statics and Mechanics of Solids project
 ---
 
 <iframe
-  src="/assets/PDFs/StaticsFinalProject.pdf"
+  src="/assets/StaticsFinalProject.pdf"
   width="100%"
   height="900px"
   style="border: none;">
